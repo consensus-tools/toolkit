@@ -1,0 +1,2025 @@
+{
+  "jobs": [
+    {
+      "id": "job_519545af-89ea-4175-8b3b-4699df0af4a6",
+      "boardId": "workflow-system",
+      "creatorPrincipalId": "system",
+      "title": "Board: workflow-system",
+      "desc": "",
+      "description": "",
+      "createdAt": "2026-03-12T22:39:20.358Z",
+      "expiresAt": "2026-03-13T22:39:20.358Z",
+      "opensAt": "2026-03-12T22:39:20.358Z",
+      "closesAt": "2026-03-13T22:39:20.358Z",
+      "createdByAgentId": "system",
+      "mode": "SUBMISSION",
+      "tags": [],
+      "priority": 0,
+      "requiredCapabilities": [],
+      "inputs": {
+        "name": "workflow-system"
+      },
+      "constraints": {},
+      "reward": 10,
+      "rewardAmount": 10,
+      "stakeRequired": 1,
+      "stakeAmount": 1,
+      "currency": "CREDITS",
+      "maxParticipants": 3,
+      "minParticipants": 1,
+      "consensusPolicy": {
+        "type": "FIRST_SUBMISSION_WINS"
+      },
+      "slashingPolicy": {
+        "enabled": false,
+        "slashPercent": 0,
+        "slashFlat": 0
+      },
+      "escrowPolicy": {
+        "type": "mint"
+      },
+      "status": "OPEN"
+    },
+    {
+      "id": "job_d9183174-5a1c-4b33-bd36-6341948bb2c0",
+      "boardId": "workflow-system",
+      "creatorPrincipalId": "system",
+      "title": "Code Merge Guard",
+      "desc": "",
+      "description": "",
+      "createdAt": "2026-03-13T02:58:09.120Z",
+      "expiresAt": "2026-03-14T02:58:09.120Z",
+      "opensAt": "2026-03-13T02:58:09.120Z",
+      "closesAt": "2026-03-14T02:58:09.120Z",
+      "createdByAgentId": "system",
+      "mode": "SUBMISSION",
+      "tags": [
+        "guard",
+        "code_merge"
+      ],
+      "priority": 0,
+      "requiredCapabilities": [],
+      "inputs": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "guardNodeId": "guard-code-merge"
+      },
+      "constraints": {},
+      "reward": 10,
+      "rewardAmount": 10,
+      "stakeRequired": 1,
+      "stakeAmount": 1,
+      "currency": "CREDITS",
+      "maxParticipants": 3,
+      "minParticipants": 1,
+      "consensusPolicy": {
+        "type": "FIRST_SUBMISSION_WINS"
+      },
+      "slashingPolicy": {
+        "enabled": false,
+        "slashPercent": 0,
+        "slashFlat": 0
+      },
+      "escrowPolicy": {
+        "type": "mint"
+      },
+      "status": "RESOLVED"
+    }
+  ],
+  "bids": [],
+  "claims": [],
+  "submissions": [
+    {
+      "id": "sub_be50d6fd-78b9-428a-a663-9a16cffd6fce",
+      "boardId": "workflow-system",
+      "submitterPrincipalId": "security-reviewer",
+      "agentId": "security-reviewer",
+      "jobId": "job_d9183174-5a1c-4b33-bd36-6341948bb2c0",
+      "submittedAt": "2026-03-13T02:58:09.122Z",
+      "createdAt": "2026-03-13T02:58:09.122Z",
+      "artifacts": {
+        "vote": "YES",
+        "risk": 0.3
+      },
+      "summary": "security-reviewer: Deterministic fallback — no AI model configured",
+      "confidence": 1,
+      "requestedPayout": 10,
+      "status": "SUBMITTED"
+    },
+    {
+      "id": "sub_8ef4e788-5201-49ce-b0a4-eb2611caac10",
+      "boardId": "workflow-system",
+      "submitterPrincipalId": "performance-analyst",
+      "agentId": "performance-analyst",
+      "jobId": "job_d9183174-5a1c-4b33-bd36-6341948bb2c0",
+      "submittedAt": "2026-03-13T02:58:09.124Z",
+      "createdAt": "2026-03-13T02:58:09.124Z",
+      "artifacts": {
+        "vote": "YES",
+        "risk": 0.3
+      },
+      "summary": "performance-analyst: Deterministic fallback — no AI model configured",
+      "confidence": 1,
+      "requestedPayout": 10,
+      "status": "SUBMITTED"
+    },
+    {
+      "id": "sub_d125c444-dfc8-4d66-8144-21322ff2a489",
+      "boardId": "workflow-system",
+      "submitterPrincipalId": "code-quality-reviewer",
+      "agentId": "code-quality-reviewer",
+      "jobId": "job_d9183174-5a1c-4b33-bd36-6341948bb2c0",
+      "submittedAt": "2026-03-13T02:58:09.125Z",
+      "createdAt": "2026-03-13T02:58:09.125Z",
+      "artifacts": {
+        "vote": "YES",
+        "risk": 0.3
+      },
+      "summary": "code-quality-reviewer: Deterministic fallback — no AI model configured",
+      "confidence": 1,
+      "requestedPayout": 10,
+      "status": "SUBMITTED"
+    }
+  ],
+  "votes": [],
+  "resolutions": [
+    {
+      "jobId": "",
+      "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+      "boardId": "workflow-system",
+      "resolvedAt": "2026-03-12T22:39:44.052Z",
+      "winners": [],
+      "winningSubmissionIds": [],
+      "payouts": [],
+      "slashes": [],
+      "consensusTrace": {
+        "tally": {
+          "yes": 3,
+          "no": 0,
+          "rewrite": 0,
+          "totalWeight": 3,
+          "weightedYes": 3,
+          "weightedNo": 0,
+          "weightedRewrite": 0,
+          "voterCount": 3
+        },
+        "quorumMet": true,
+        "weightedYesRatio": 1,
+        "weightingMode": "hybrid"
+      },
+      "finalArtifact": null,
+      "auditLog": [
+        "workflow_guard:wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "decision:ALLOW"
+      ]
+    },
+    {
+      "jobId": "",
+      "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+      "boardId": "workflow-system",
+      "resolvedAt": "2026-03-12T23:14:27.146Z",
+      "winners": [],
+      "winningSubmissionIds": [],
+      "payouts": [],
+      "slashes": [],
+      "consensusTrace": {
+        "tally": {
+          "yes": 3,
+          "no": 0,
+          "rewrite": 0,
+          "totalWeight": 3,
+          "weightedYes": 3,
+          "weightedNo": 0,
+          "weightedRewrite": 0,
+          "voterCount": 3
+        },
+        "quorumMet": true,
+        "weightedYesRatio": 1,
+        "weightingMode": "hybrid"
+      },
+      "finalArtifact": null,
+      "auditLog": [
+        "workflow_guard:wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "decision:ALLOW"
+      ]
+    },
+    {
+      "jobId": "job_d9183174-5a1c-4b33-bd36-6341948bb2c0",
+      "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+      "boardId": "workflow-system",
+      "resolvedAt": "2026-03-13T02:58:09.126Z",
+      "winners": [],
+      "winningSubmissionIds": [],
+      "payouts": [],
+      "slashes": [],
+      "consensusTrace": {
+        "tally": {
+          "yes": 3,
+          "no": 0,
+          "rewrite": 0,
+          "totalWeight": 3,
+          "weightedYes": 3,
+          "weightedNo": 0,
+          "weightedRewrite": 0,
+          "voterCount": 3
+        },
+        "quorumMet": true,
+        "weightedYesRatio": 1,
+        "weightingMode": "hybrid"
+      },
+      "finalArtifact": null,
+      "auditLog": [
+        "workflow_guard:wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "decision:ALLOW"
+      ]
+    }
+  ],
+  "ledger": [
+    {
+      "id": "ledger_d3a1b590-ae36-4688-8ae2-c912920de0a9",
+      "at": "2026-03-12T22:39:44.052Z",
+      "type": "WORKFLOW_FEE",
+      "agentId": "workflow:wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+      "amount": 0,
+      "reason": "guard_consensus:wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd:ALLOW"
+    },
+    {
+      "id": "ledger_b84d2b59-89cd-4727-b212-eb66077794fa",
+      "at": "2026-03-12T23:14:27.146Z",
+      "type": "WORKFLOW_FEE",
+      "agentId": "workflow:wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+      "amount": 0,
+      "reason": "guard_consensus:wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f:ALLOW"
+    },
+    {
+      "id": "ledger_7fc2d16e-dc38-4435-8923-42a147194a99",
+      "at": "2026-03-13T02:58:09.126Z",
+      "type": "WORKFLOW_FEE",
+      "agentId": "workflow:wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+      "amount": 0,
+      "reason": "guard_consensus:wfrun_42ebd809-eff8-49c2-8293-7eac45529c20:ALLOW"
+    }
+  ],
+  "audit": [
+    {
+      "id": "audit_021fd59d-0648-4057-be98-5619cbf23210",
+      "at": "2026-03-12T22:39:20.358Z",
+      "type": "job_posted",
+      "jobId": "job_519545af-89ea-4175-8b3b-4699df0af4a6",
+      "actorAgentId": "system",
+      "details": {
+        "title": "Board: workflow-system"
+      }
+    },
+    {
+      "id": "audit_f689309c-0e76-447d-8256-2c3f7a94d50b",
+      "at": "2026-03-12T22:39:44.045Z",
+      "type": "WORKFLOW_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "name": "Template 1 - GitHub PR Merge Guard (copy)"
+      }
+    },
+    {
+      "id": "audit_9298ad25-1d5c-4815-9b56-3969dd671c15",
+      "at": "2026-03-12T22:39:44.047Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "node_index": 0,
+        "node_id": "trigger-github-pr",
+        "node_type": "trigger"
+      }
+    },
+    {
+      "id": "audit_42bb8793-f61c-4a33-af07-bcf12c8e9365",
+      "at": "2026-03-12T22:39:44.047Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "node_index": 0,
+        "node_id": "trigger-github-pr",
+        "node_type": "trigger",
+        "duration_ms": 0,
+        "output": {
+          "ok": true,
+          "trigger": "github.pr.opened",
+          "provider": "github",
+          "repo": "",
+          "branch": "main",
+          "warning": "repo is not configured"
+        }
+      }
+    },
+    {
+      "id": "audit_b72eda9d-7ae1-483b-b1dd-ce2d5178c024",
+      "at": "2026-03-12T22:39:44.048Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "node_index": 1,
+        "node_id": "parallel-review",
+        "node_type": "group"
+      }
+    },
+    {
+      "id": "audit_a5f3492e-8406-4f0a-a8c2-04b52f7be302",
+      "at": "2026-03-12T22:39:44.049Z",
+      "type": "AGENT_VERDICT",
+      "details": {
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "boardId": "workflow-system",
+        "evaluator": "security-reviewer",
+        "verdict": "YES",
+        "risk": 0.3,
+        "reason": "security-reviewer: Deterministic fallback — no AI model configured",
+        "weight": 1,
+        "reputation": 100,
+        "guardType": "agent_action",
+        "linkedGuardId": "guard-code-merge"
+      }
+    },
+    {
+      "id": "audit_d1f0286b-d0f6-4b3d-9fdc-efda6d452e76",
+      "at": "2026-03-12T22:39:44.049Z",
+      "type": "AGENT_VERDICT",
+      "details": {
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "boardId": "workflow-system",
+        "evaluator": "performance-analyst",
+        "verdict": "YES",
+        "risk": 0.3,
+        "reason": "performance-analyst: Deterministic fallback — no AI model configured",
+        "weight": 1,
+        "reputation": 100,
+        "guardType": "agent_action",
+        "linkedGuardId": "guard-code-merge"
+      }
+    },
+    {
+      "id": "audit_2b232673-1db3-4236-9509-03aed1ef3f1d",
+      "at": "2026-03-12T22:39:44.050Z",
+      "type": "AGENT_VERDICT",
+      "details": {
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "boardId": "workflow-system",
+        "evaluator": "code-quality-reviewer",
+        "verdict": "YES",
+        "risk": 0.3,
+        "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured",
+        "weight": 1,
+        "reputation": 100,
+        "guardType": "agent_action",
+        "linkedGuardId": "guard-code-merge"
+      }
+    },
+    {
+      "id": "audit_52c5cbb6-320c-45f9-b9b5-1b7bda191253",
+      "at": "2026-03-12T22:39:44.051Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "node_index": 1,
+        "node_id": "parallel-review",
+        "node_type": "group",
+        "duration_ms": 3,
+        "output": {
+          "ok": true,
+          "group": true,
+          "children": [
+            "agent-1",
+            "agent-2",
+            "agent-3"
+          ],
+          "results": {
+            "agent-1": {
+              "votes": [
+                {
+                  "evaluator": "security-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "security-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "security-reviewer",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-2": {
+              "votes": [
+                {
+                  "evaluator": "performance-analyst",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "performance-analyst: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "performance-analyst",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-3": {
+              "votes": [
+                {
+                  "evaluator": "code-quality-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "code-quality-reviewer",
+                  "reputation": 100
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "audit_9295b2a8-69c4-4734-b339-bbcadf647c45",
+      "at": "2026-03-12T22:39:44.051Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "node_index": 2,
+        "node_id": "guard-code-merge",
+        "node_type": "guard"
+      }
+    },
+    {
+      "id": "audit_e1367ef8-c3a7-408f-a0aa-43df0e51589f",
+      "at": "2026-03-12T22:39:44.052Z",
+      "type": "RISK_SCORE",
+      "details": {
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "boardId": "workflow-system",
+        "risk_score": 0.3,
+        "decision": "ALLOW",
+        "guard_type": "code_merge",
+        "voter_count": 3,
+        "yes_count": 3,
+        "no_count": 0,
+        "rewrite_count": 0,
+        "quorum_threshold": 0.6,
+        "risk_threshold": 0.7,
+        "weighted_yes_ratio": 1
+      }
+    },
+    {
+      "id": "audit_040b8fb9-25f0-4831-b9a3-9168950eef13",
+      "at": "2026-03-12T22:39:44.052Z",
+      "type": "CONSENSUS_QUORUM",
+      "details": {
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "boardId": "workflow-system",
+        "quorum_score": 1,
+        "quorum_met": true,
+        "total_voters": 3,
+        "total_weight": 3,
+        "decision": "ALLOW",
+        "guard_type": "code_merge",
+        "quorum_threshold": 0.6,
+        "risk_threshold": 0.7
+      }
+    },
+    {
+      "id": "audit_0c0d66f0-1331-4baf-9a8e-e7b64a8ee16b",
+      "at": "2026-03-12T22:39:44.052Z",
+      "type": "FINAL_DECISION",
+      "details": {
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "boardId": "workflow-system",
+        "decision": "ALLOW",
+        "reason": "code_merge consensus: 3/3 YES votes",
+        "risk_score": 0.3,
+        "guard_type": "code_merge",
+        "consensus_meta": {
+          "quorumMet": true,
+          "weightedYesRatio": 1,
+          "voterCount": 3
+        }
+      }
+    },
+    {
+      "id": "audit_39b8e9ae-5ce2-49d2-8a18-3d089eaefcc4",
+      "at": "2026-03-12T22:39:44.053Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "node_index": 2,
+        "node_id": "guard-code-merge",
+        "node_type": "guard",
+        "duration_ms": 2,
+        "output": {
+          "decision": "ALLOW",
+          "risk": 0.3,
+          "hitlThreshold": 0.6,
+          "boardResolution": true
+        }
+      }
+    },
+    {
+      "id": "audit_2c579a67-3aa8-4330-8246-339015c091c8",
+      "at": "2026-03-12T22:39:44.053Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "node_index": 3,
+        "node_id": "human-approval-final-yes-no",
+        "node_type": "hitl"
+      }
+    },
+    {
+      "id": "audit_1ca2c092-f4ab-468c-a0d5-ee055661c9bf",
+      "at": "2026-03-12T22:39:44.054Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "node_index": 3,
+        "node_id": "human-approval-final-yes-no",
+        "node_type": "hitl",
+        "duration_ms": 1,
+        "output": {
+          "pause": false,
+          "skipped": true,
+          "risk": 0.3,
+          "threshold": 0.5,
+          "decision": "ALLOW"
+        }
+      }
+    },
+    {
+      "id": "audit_355c1ee1-4407-4314-9654-a75c518565c0",
+      "at": "2026-03-12T22:39:44.054Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "node_index": 4,
+        "node_id": "action-merge-pr",
+        "node_type": "action"
+      }
+    },
+    {
+      "id": "audit_30037636-b649-4fcb-82b9-1c06b9a0b1b5",
+      "at": "2026-03-12T22:39:44.055Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "node_index": 4,
+        "node_id": "action-merge-pr",
+        "node_type": "action",
+        "duration_ms": 1,
+        "output": {
+          "ok": false,
+          "action": "github.merge_pr",
+          "error": "No PR context available"
+        }
+      }
+    },
+    {
+      "id": "audit_b13624a1-28fa-4828-9a16-859ea9a6b1c8",
+      "at": "2026-03-12T22:39:44.055Z",
+      "type": "WORKFLOW_COMPLETED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+        "result": "github.merge_pr"
+      }
+    },
+    {
+      "id": "audit_c97b41d3-8097-43df-8fb6-228ed79ee7b5",
+      "at": "2026-03-12T23:14:27.124Z",
+      "type": "WORKFLOW_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "name": "Template 1 - GitHub PR Merge Guard (copy)"
+      }
+    },
+    {
+      "id": "audit_5dd95fba-2722-45ff-87cf-e9c044b08921",
+      "at": "2026-03-12T23:14:27.131Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "node_index": 0,
+        "node_id": "trigger-github-pr",
+        "node_type": "trigger"
+      }
+    },
+    {
+      "id": "audit_f7d9b3c3-32f3-4ab2-8df9-fded654b3f37",
+      "at": "2026-03-12T23:14:27.133Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "node_index": 0,
+        "node_id": "trigger-github-pr",
+        "node_type": "trigger",
+        "duration_ms": 3,
+        "output": {
+          "ok": true,
+          "trigger": "github.pr.opened",
+          "provider": "github",
+          "repo": "",
+          "branch": "main",
+          "warning": "repo is not configured"
+        }
+      }
+    },
+    {
+      "id": "audit_3a036a96-c2d6-4531-b305-ca66a01f6453",
+      "at": "2026-03-12T23:14:27.134Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "node_index": 1,
+        "node_id": "parallel-review",
+        "node_type": "group"
+      }
+    },
+    {
+      "id": "audit_695371d8-ca74-45f2-942e-f31372c58dac",
+      "at": "2026-03-12T23:14:27.138Z",
+      "type": "AGENT_VERDICT",
+      "details": {
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "boardId": "workflow-system",
+        "evaluator": "security-reviewer",
+        "verdict": "YES",
+        "risk": 0.3,
+        "reason": "security-reviewer: Deterministic fallback — no AI model configured",
+        "weight": 1,
+        "reputation": 100,
+        "guardType": "agent_action",
+        "linkedGuardId": "guard-code-merge"
+      }
+    },
+    {
+      "id": "audit_f72b18f6-4124-4f89-af2e-614234150aab",
+      "at": "2026-03-12T23:14:27.141Z",
+      "type": "AGENT_VERDICT",
+      "details": {
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "boardId": "workflow-system",
+        "evaluator": "performance-analyst",
+        "verdict": "YES",
+        "risk": 0.3,
+        "reason": "performance-analyst: Deterministic fallback — no AI model configured",
+        "weight": 1,
+        "reputation": 100,
+        "guardType": "agent_action",
+        "linkedGuardId": "guard-code-merge"
+      }
+    },
+    {
+      "id": "audit_3b39881b-18e8-454c-9b85-6614e5e2741b",
+      "at": "2026-03-12T23:14:27.142Z",
+      "type": "AGENT_VERDICT",
+      "details": {
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "boardId": "workflow-system",
+        "evaluator": "code-quality-reviewer",
+        "verdict": "YES",
+        "risk": 0.3,
+        "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured",
+        "weight": 1,
+        "reputation": 100,
+        "guardType": "agent_action",
+        "linkedGuardId": "guard-code-merge"
+      }
+    },
+    {
+      "id": "audit_ede5f5c2-7499-4f45-b8ab-95a6173e2dc2",
+      "at": "2026-03-12T23:14:27.143Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "node_index": 1,
+        "node_id": "parallel-review",
+        "node_type": "group",
+        "duration_ms": 9,
+        "output": {
+          "ok": true,
+          "group": true,
+          "children": [
+            "agent-1",
+            "agent-2",
+            "agent-3"
+          ],
+          "results": {
+            "agent-1": {
+              "votes": [
+                {
+                  "evaluator": "security-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "security-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "security-reviewer",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-2": {
+              "votes": [
+                {
+                  "evaluator": "performance-analyst",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "performance-analyst: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "performance-analyst",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-3": {
+              "votes": [
+                {
+                  "evaluator": "code-quality-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "code-quality-reviewer",
+                  "reputation": 100
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "audit_0fa2a4ef-e518-45b9-a82a-8cc22c675998",
+      "at": "2026-03-12T23:14:27.144Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "node_index": 2,
+        "node_id": "guard-code-merge",
+        "node_type": "guard"
+      }
+    },
+    {
+      "id": "audit_acb06a9f-cdbd-4bd3-a4fc-fd5afabdfc1f",
+      "at": "2026-03-12T23:14:27.146Z",
+      "type": "RISK_SCORE",
+      "details": {
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "boardId": "workflow-system",
+        "risk_score": 0.3,
+        "decision": "ALLOW",
+        "guard_type": "code_merge",
+        "voter_count": 3,
+        "yes_count": 3,
+        "no_count": 0,
+        "rewrite_count": 0,
+        "quorum_threshold": 0.6,
+        "risk_threshold": 0.7,
+        "weighted_yes_ratio": 1
+      }
+    },
+    {
+      "id": "audit_0c113dea-4ddd-4625-abd7-ec82a71abb31",
+      "at": "2026-03-12T23:14:27.146Z",
+      "type": "CONSENSUS_QUORUM",
+      "details": {
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "boardId": "workflow-system",
+        "quorum_score": 1,
+        "quorum_met": true,
+        "total_voters": 3,
+        "total_weight": 3,
+        "decision": "ALLOW",
+        "guard_type": "code_merge",
+        "quorum_threshold": 0.6,
+        "risk_threshold": 0.7
+      }
+    },
+    {
+      "id": "audit_d5e4d298-1d55-42e2-826e-2d2727244536",
+      "at": "2026-03-12T23:14:27.146Z",
+      "type": "FINAL_DECISION",
+      "details": {
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "boardId": "workflow-system",
+        "decision": "ALLOW",
+        "reason": "code_merge consensus: 3/3 YES votes",
+        "risk_score": 0.3,
+        "guard_type": "code_merge",
+        "consensus_meta": {
+          "quorumMet": true,
+          "weightedYesRatio": 1,
+          "voterCount": 3
+        }
+      }
+    },
+    {
+      "id": "audit_d4746251-79dc-41c5-a587-5d0816f98cde",
+      "at": "2026-03-12T23:14:27.148Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "node_index": 2,
+        "node_id": "guard-code-merge",
+        "node_type": "guard",
+        "duration_ms": 4,
+        "output": {
+          "decision": "ALLOW",
+          "risk": 0.3,
+          "hitlThreshold": 0.6,
+          "boardResolution": true
+        }
+      }
+    },
+    {
+      "id": "audit_1537722a-d9b5-438a-bf4b-3d8df612a7cd",
+      "at": "2026-03-12T23:14:27.148Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "node_index": 3,
+        "node_id": "human-approval-final-yes-no",
+        "node_type": "hitl"
+      }
+    },
+    {
+      "id": "audit_219a1636-9250-4026-9f4e-0eb49824aad3",
+      "at": "2026-03-12T23:14:27.150Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "node_index": 3,
+        "node_id": "human-approval-final-yes-no",
+        "node_type": "hitl",
+        "duration_ms": 2,
+        "output": {
+          "pause": false,
+          "skipped": true,
+          "risk": 0.3,
+          "threshold": 0.5,
+          "decision": "ALLOW"
+        }
+      }
+    },
+    {
+      "id": "audit_f6824ceb-32be-423b-850c-b41157c4a3e9",
+      "at": "2026-03-12T23:14:27.151Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "node_index": 4,
+        "node_id": "action-merge-pr",
+        "node_type": "action"
+      }
+    },
+    {
+      "id": "audit_6635b336-4d58-42b1-a4b4-c95fc9b54c4e",
+      "at": "2026-03-12T23:14:27.152Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "node_index": 4,
+        "node_id": "action-merge-pr",
+        "node_type": "action",
+        "duration_ms": 1,
+        "output": {
+          "ok": false,
+          "action": "github.merge_pr",
+          "error": "No PR context available"
+        }
+      }
+    },
+    {
+      "id": "audit_9c814784-be6d-482a-8f95-5022bf94155d",
+      "at": "2026-03-12T23:14:27.153Z",
+      "type": "WORKFLOW_COMPLETED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+        "result": "github.merge_pr"
+      }
+    },
+    {
+      "id": "audit_17216a91-a5c5-4338-8bd1-7f11e4dd9dad",
+      "at": "2026-03-13T02:58:09.096Z",
+      "type": "WORKFLOW_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "name": "Template 1 - GitHub PR Merge Guard (copy)"
+      }
+    },
+    {
+      "id": "audit_39dc5d5b-c426-463a-8be6-a11caa9a3a8a",
+      "at": "2026-03-13T02:58:09.102Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "node_index": 0,
+        "node_id": "trigger-github-pr",
+        "node_type": "trigger"
+      }
+    },
+    {
+      "id": "audit_ddb9c640-b5d4-415c-9262-b15453f0b24a",
+      "at": "2026-03-13T02:58:09.104Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "node_index": 0,
+        "node_id": "trigger-github-pr",
+        "node_type": "trigger",
+        "duration_ms": 3,
+        "output": {
+          "ok": true,
+          "trigger": "github.pr.opened",
+          "provider": "github",
+          "repo": "",
+          "branch": "main",
+          "warning": "repo is not configured"
+        }
+      }
+    },
+    {
+      "id": "audit_69ba35ad-a09e-46ae-a6d3-85700d2366be",
+      "at": "2026-03-13T02:58:09.107Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "node_index": 1,
+        "node_id": "parallel-review",
+        "node_type": "group"
+      }
+    },
+    {
+      "id": "audit_262c4079-5e94-43d0-a2bd-c705284108a4",
+      "at": "2026-03-13T02:58:09.112Z",
+      "type": "AGENT_VERDICT",
+      "details": {
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "boardId": "workflow-system",
+        "evaluator": "security-reviewer",
+        "verdict": "YES",
+        "risk": 0.3,
+        "reason": "security-reviewer: Deterministic fallback — no AI model configured",
+        "weight": 1,
+        "reputation": 100,
+        "guardType": "agent_action",
+        "linkedGuardId": "guard-code-merge"
+      }
+    },
+    {
+      "id": "audit_ef8f482d-233c-4a45-aa30-789852e2331e",
+      "at": "2026-03-13T02:58:09.114Z",
+      "type": "AGENT_VERDICT",
+      "details": {
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "boardId": "workflow-system",
+        "evaluator": "performance-analyst",
+        "verdict": "YES",
+        "risk": 0.3,
+        "reason": "performance-analyst: Deterministic fallback — no AI model configured",
+        "weight": 1,
+        "reputation": 100,
+        "guardType": "agent_action",
+        "linkedGuardId": "guard-code-merge"
+      }
+    },
+    {
+      "id": "audit_0f1d61bd-7a5a-4f27-b5da-fb0ef299e730",
+      "at": "2026-03-13T02:58:09.116Z",
+      "type": "AGENT_VERDICT",
+      "details": {
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "boardId": "workflow-system",
+        "evaluator": "code-quality-reviewer",
+        "verdict": "YES",
+        "risk": 0.3,
+        "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured",
+        "weight": 1,
+        "reputation": 100,
+        "guardType": "agent_action",
+        "linkedGuardId": "guard-code-merge"
+      }
+    },
+    {
+      "id": "audit_4b59c469-fca4-4e9a-9411-0b94f4e087a5",
+      "at": "2026-03-13T02:58:09.117Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "node_index": 1,
+        "node_id": "parallel-review",
+        "node_type": "group",
+        "duration_ms": 11,
+        "output": {
+          "ok": true,
+          "group": true,
+          "children": [
+            "agent-1",
+            "agent-2",
+            "agent-3"
+          ],
+          "results": {
+            "agent-1": {
+              "votes": [
+                {
+                  "evaluator": "security-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "security-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "security-reviewer",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-2": {
+              "votes": [
+                {
+                  "evaluator": "performance-analyst",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "performance-analyst: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "performance-analyst",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-3": {
+              "votes": [
+                {
+                  "evaluator": "code-quality-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "code-quality-reviewer",
+                  "reputation": 100
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "audit_01606e4c-d2ee-46cc-9efe-3397d3d2c4d4",
+      "at": "2026-03-13T02:58:09.118Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "node_index": 2,
+        "node_id": "guard-code-merge",
+        "node_type": "guard"
+      }
+    },
+    {
+      "id": "audit_641be543-4ef9-4347-8a3d-38a9734a3f71",
+      "at": "2026-03-13T02:58:09.120Z",
+      "type": "job_posted",
+      "jobId": "job_d9183174-5a1c-4b33-bd36-6341948bb2c0",
+      "actorAgentId": "system",
+      "details": {
+        "title": "Code Merge Guard"
+      }
+    },
+    {
+      "id": "audit_9325e759-c534-4479-bff8-556445c1e256",
+      "at": "2026-03-13T02:58:09.122Z",
+      "type": "job_submitted",
+      "jobId": "job_d9183174-5a1c-4b33-bd36-6341948bb2c0",
+      "actorAgentId": "security-reviewer",
+      "details": {
+        "submissionId": "sub_be50d6fd-78b9-428a-a663-9a16cffd6fce"
+      }
+    },
+    {
+      "id": "audit_2523494a-cf2c-48a4-a797-2ec82eabf545",
+      "at": "2026-03-13T02:58:09.124Z",
+      "type": "job_submitted",
+      "jobId": "job_d9183174-5a1c-4b33-bd36-6341948bb2c0",
+      "actorAgentId": "performance-analyst",
+      "details": {
+        "submissionId": "sub_8ef4e788-5201-49ce-b0a4-eb2611caac10"
+      }
+    },
+    {
+      "id": "audit_b1e0ce80-038b-4688-a742-a272681ba810",
+      "at": "2026-03-13T02:58:09.125Z",
+      "type": "job_submitted",
+      "jobId": "job_d9183174-5a1c-4b33-bd36-6341948bb2c0",
+      "actorAgentId": "code-quality-reviewer",
+      "details": {
+        "submissionId": "sub_d125c444-dfc8-4d66-8144-21322ff2a489"
+      }
+    },
+    {
+      "id": "audit_09592cde-7e66-44a2-a69d-d9c9a5174c48",
+      "at": "2026-03-13T02:58:09.126Z",
+      "type": "RISK_SCORE",
+      "details": {
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "boardId": "workflow-system",
+        "risk_score": 0.3,
+        "decision": "ALLOW",
+        "guard_type": "code_merge",
+        "voter_count": 3,
+        "yes_count": 3,
+        "no_count": 0,
+        "rewrite_count": 0,
+        "quorum_threshold": 0.6,
+        "risk_threshold": 0.7,
+        "weighted_yes_ratio": 1
+      }
+    },
+    {
+      "id": "audit_3e8dc71c-b68e-4ff0-81ca-0e0d417e79ac",
+      "at": "2026-03-13T02:58:09.126Z",
+      "type": "CONSENSUS_QUORUM",
+      "details": {
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "boardId": "workflow-system",
+        "quorum_score": 1,
+        "quorum_met": true,
+        "total_voters": 3,
+        "total_weight": 3,
+        "decision": "ALLOW",
+        "guard_type": "code_merge",
+        "quorum_threshold": 0.6,
+        "risk_threshold": 0.7
+      }
+    },
+    {
+      "id": "audit_ba44612d-8209-4410-aac6-53c18b709f94",
+      "at": "2026-03-13T02:58:09.126Z",
+      "type": "FINAL_DECISION",
+      "details": {
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "boardId": "workflow-system",
+        "decision": "ALLOW",
+        "reason": "code_merge consensus: 3/3 YES votes",
+        "risk_score": 0.3,
+        "guard_type": "code_merge",
+        "consensus_meta": {
+          "quorumMet": true,
+          "weightedYesRatio": 1,
+          "voterCount": 3
+        }
+      }
+    },
+    {
+      "id": "audit_d9fa5f67-ed5a-490b-84cf-a06567fdf9ef",
+      "at": "2026-03-13T02:58:09.128Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "node_index": 2,
+        "node_id": "guard-code-merge",
+        "node_type": "guard",
+        "duration_ms": 10,
+        "output": {
+          "decision": "ALLOW",
+          "risk": 0.3,
+          "hitlThreshold": 0.6,
+          "boardResolution": true
+        }
+      }
+    },
+    {
+      "id": "audit_9b465650-c384-4683-b7b6-ae18ee49e8aa",
+      "at": "2026-03-13T02:58:09.130Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "node_index": 3,
+        "node_id": "human-approval-final-yes-no",
+        "node_type": "hitl"
+      }
+    },
+    {
+      "id": "audit_a1e38362-9f48-47db-949b-49950d043ac4",
+      "at": "2026-03-13T02:58:09.131Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "node_index": 3,
+        "node_id": "human-approval-final-yes-no",
+        "node_type": "hitl",
+        "duration_ms": 2,
+        "output": {
+          "pause": false,
+          "skipped": true,
+          "risk": 0.3,
+          "threshold": 0.5,
+          "decision": "ALLOW"
+        }
+      }
+    },
+    {
+      "id": "audit_e2e9eeb9-d3a9-4abb-a85a-830ea2ee8149",
+      "at": "2026-03-13T02:58:09.132Z",
+      "type": "WORKFLOW_NODE_STARTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "node_index": 4,
+        "node_id": "action-merge-pr",
+        "node_type": "action"
+      }
+    },
+    {
+      "id": "audit_e1b0b62b-c69d-4b34-8be9-e98ede620fa3",
+      "at": "2026-03-13T02:58:09.134Z",
+      "type": "WORKFLOW_NODE_EXECUTED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "node_index": 4,
+        "node_id": "action-merge-pr",
+        "node_type": "action",
+        "duration_ms": 2,
+        "output": {
+          "ok": false,
+          "action": "github.merge_pr",
+          "error": "No PR context available"
+        }
+      }
+    },
+    {
+      "id": "audit_b77531a4-641f-4f5a-b5ed-0bbd0fd41037",
+      "at": "2026-03-13T02:58:09.135Z",
+      "type": "WORKFLOW_COMPLETED",
+      "details": {
+        "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+        "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+        "result": "github.merge_pr"
+      }
+    }
+  ],
+  "errors": [],
+  "agents": [],
+  "participants": [
+    {
+      "id": "part_9f751faf-9286-4fc8-8e6c-599ee98a4afb",
+      "boardId": "workflow-system",
+      "subjectType": "agent",
+      "subjectId": "security-reviewer",
+      "role": "voter",
+      "weight": 1,
+      "reputation": 100,
+      "status": "active",
+      "metadata": {},
+      "createdAt": "2026-03-12T22:39:44.049Z"
+    },
+    {
+      "id": "part_18108055-de61-44f6-8fca-6d7bf654a873",
+      "boardId": "workflow-system",
+      "subjectType": "agent",
+      "subjectId": "performance-analyst",
+      "role": "voter",
+      "weight": 1,
+      "reputation": 100,
+      "status": "active",
+      "metadata": {},
+      "createdAt": "2026-03-12T22:39:44.049Z"
+    },
+    {
+      "id": "part_1595ab32-99e9-4d68-aed4-d39d91cbe7b5",
+      "boardId": "workflow-system",
+      "subjectType": "agent",
+      "subjectId": "code-quality-reviewer",
+      "role": "voter",
+      "weight": 1,
+      "reputation": 100,
+      "status": "active",
+      "metadata": {},
+      "createdAt": "2026-03-12T22:39:44.050Z"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+      "name": "Template 1 - GitHub PR Merge Guard (copy)",
+      "definition": {
+        "boardId": "workflow-system",
+        "nodes": [
+          {
+            "id": "trigger-github-pr",
+            "type": "trigger",
+            "label": "GitHub PR Opened",
+            "config": {
+              "source": "github.pr.opened",
+              "repo": "",
+              "branch": "main"
+            }
+          },
+          {
+            "id": "parallel-review",
+            "type": "group",
+            "label": "Parallel Review",
+            "config": {
+              "linkedGuardId": "guard-code-merge",
+              "children": [
+                {
+                  "id": "agent-1",
+                  "type": "agent",
+                  "label": "Security Reviewer",
+                  "config": {
+                    "agentCount": 1,
+                    "personaMode": "manual",
+                    "personaNames": "security-reviewer",
+                    "model": "gpt-5.4"
+                  }
+                },
+                {
+                  "id": "agent-2",
+                  "type": "agent",
+                  "label": "Performance Analyst",
+                  "config": {
+                    "agentCount": 1,
+                    "personaMode": "manual",
+                    "personaNames": "performance-analyst",
+                    "model": "gpt-5.4"
+                  }
+                },
+                {
+                  "id": "agent-3",
+                  "type": "agent",
+                  "label": "Code Quality",
+                  "config": {
+                    "agentCount": 1,
+                    "personaMode": "manual",
+                    "personaNames": "code-quality-reviewer",
+                    "model": "gpt-5.4"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "guard-code-merge",
+            "type": "guard",
+            "label": "Code Merge Guard",
+            "config": {
+              "guardType": "code_merge",
+              "quorum": 0.6,
+              "riskThreshold": 0.7,
+              "hitlThreshold": 0.6,
+              "blockAboveRisk": 0.92,
+              "numberOfReviewers": 3,
+              "policyPack": "merge-default"
+            }
+          },
+          {
+            "id": "human-approval-final-yes-no",
+            "type": "hitl",
+            "label": "Slack Final Execute Y/N",
+            "config": {
+              "channel": "slack",
+              "mode": "yes-no",
+              "threshold": 0.5
+            }
+          },
+          {
+            "id": "action-merge-pr",
+            "type": "action",
+            "label": "Merge PR",
+            "config": {
+              "action": "github.merge_pr",
+              "requireGuardPass": true,
+              "requireFinalHumanApprovalYes": true,
+              "idempotencyKeyFrom": "pr.sha"
+            }
+          }
+        ]
+      },
+      "createdAt": "2026-03-12T22:39:42.127Z",
+      "updatedAt": "2026-03-12T22:39:42.127Z"
+    }
+  ],
+  "workflowRuns": [
+    {
+      "id": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+      "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+      "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+      "status": "completed",
+      "cursor": {
+        "trigger-github-pr": {
+          "ok": true,
+          "trigger": "github.pr.opened",
+          "provider": "github",
+          "repo": "",
+          "branch": "main",
+          "warning": "repo is not configured"
+        },
+        "parallel-review": {
+          "ok": true,
+          "group": true,
+          "children": [
+            "agent-1",
+            "agent-2",
+            "agent-3"
+          ],
+          "results": {
+            "agent-1": {
+              "votes": [
+                {
+                  "evaluator": "security-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "security-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "security-reviewer",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-2": {
+              "votes": [
+                {
+                  "evaluator": "performance-analyst",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "performance-analyst: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "performance-analyst",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-3": {
+              "votes": [
+                {
+                  "evaluator": "code-quality-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "code-quality-reviewer",
+                  "reputation": 100
+                }
+              ]
+            }
+          }
+        },
+        "guard-code-merge": {
+          "decision": "ALLOW",
+          "risk": 0.3,
+          "reasons": [],
+          "consensus": {
+            "tally": {
+              "yes": 3,
+              "no": 0,
+              "rewrite": 0,
+              "totalWeight": 3,
+              "weightedYes": 3,
+              "weightedNo": 0,
+              "weightedRewrite": 0,
+              "voterCount": 3
+            },
+            "quorumMet": true,
+            "weightedYesRatio": 1,
+            "weightingMode": "hybrid"
+          },
+          "boardResolution": true,
+          "hitlThreshold": 0.6
+        },
+        "human-approval-final-yes-no": {
+          "pause": false,
+          "skipped": true,
+          "risk": 0.3,
+          "threshold": 0.5,
+          "decision": "ALLOW"
+        },
+        "action-merge-pr": {
+          "ok": false,
+          "action": "github.merge_pr",
+          "error": "No PR context available"
+        }
+      },
+      "createdAt": "2026-03-12T22:39:44.045Z",
+      "completedAt": "2026-03-12T22:39:44.055Z",
+      "result": "github.merge_pr"
+    },
+    {
+      "id": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+      "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+      "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+      "status": "completed",
+      "cursor": {
+        "trigger-github-pr": {
+          "ok": true,
+          "trigger": "github.pr.opened",
+          "provider": "github",
+          "repo": "",
+          "branch": "main",
+          "warning": "repo is not configured"
+        },
+        "parallel-review": {
+          "ok": true,
+          "group": true,
+          "children": [
+            "agent-1",
+            "agent-2",
+            "agent-3"
+          ],
+          "results": {
+            "agent-1": {
+              "votes": [
+                {
+                  "evaluator": "security-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "security-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "security-reviewer",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-2": {
+              "votes": [
+                {
+                  "evaluator": "performance-analyst",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "performance-analyst: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "performance-analyst",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-3": {
+              "votes": [
+                {
+                  "evaluator": "code-quality-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "code-quality-reviewer",
+                  "reputation": 100
+                }
+              ]
+            }
+          }
+        },
+        "guard-code-merge": {
+          "decision": "ALLOW",
+          "risk": 0.3,
+          "reasons": [],
+          "consensus": {
+            "tally": {
+              "yes": 3,
+              "no": 0,
+              "rewrite": 0,
+              "totalWeight": 3,
+              "weightedYes": 3,
+              "weightedNo": 0,
+              "weightedRewrite": 0,
+              "voterCount": 3
+            },
+            "quorumMet": true,
+            "weightedYesRatio": 1,
+            "weightingMode": "hybrid"
+          },
+          "boardResolution": true,
+          "hitlThreshold": 0.6
+        },
+        "human-approval-final-yes-no": {
+          "pause": false,
+          "skipped": true,
+          "risk": 0.3,
+          "threshold": 0.5,
+          "decision": "ALLOW"
+        },
+        "action-merge-pr": {
+          "ok": false,
+          "action": "github.merge_pr",
+          "error": "No PR context available"
+        }
+      },
+      "createdAt": "2026-03-12T23:14:27.124Z",
+      "completedAt": "2026-03-12T23:14:27.153Z",
+      "result": "github.merge_pr"
+    },
+    {
+      "id": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+      "workflowId": "wf_bcfa50e2-db14-4b73-b78c-119a65439642",
+      "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+      "status": "completed",
+      "cursor": {
+        "trigger-github-pr": {
+          "ok": true,
+          "trigger": "github.pr.opened",
+          "provider": "github",
+          "repo": "",
+          "branch": "main",
+          "warning": "repo is not configured"
+        },
+        "parallel-review": {
+          "ok": true,
+          "group": true,
+          "children": [
+            "agent-1",
+            "agent-2",
+            "agent-3"
+          ],
+          "results": {
+            "agent-1": {
+              "votes": [
+                {
+                  "evaluator": "security-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "security-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "security-reviewer",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-2": {
+              "votes": [
+                {
+                  "evaluator": "performance-analyst",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "performance-analyst: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "performance-analyst",
+                  "reputation": 100
+                }
+              ]
+            },
+            "agent-3": {
+              "votes": [
+                {
+                  "evaluator": "code-quality-reviewer",
+                  "vote": "YES",
+                  "risk": 0.3,
+                  "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured"
+                }
+              ],
+              "aggregatedRisk": 0.3,
+              "agentCount": 1,
+              "personas": [
+                {
+                  "name": "code-quality-reviewer",
+                  "reputation": 100
+                }
+              ]
+            }
+          }
+        },
+        "guard-code-merge": {
+          "decision": "ALLOW",
+          "risk": 0.3,
+          "reasons": [],
+          "consensus": {
+            "tally": {
+              "yes": 3,
+              "no": 0,
+              "rewrite": 0,
+              "totalWeight": 3,
+              "weightedYes": 3,
+              "weightedNo": 0,
+              "weightedRewrite": 0,
+              "voterCount": 3
+            },
+            "quorumMet": true,
+            "weightedYesRatio": 1,
+            "weightingMode": "hybrid"
+          },
+          "boardResolution": true,
+          "hitlThreshold": 0.6
+        },
+        "human-approval-final-yes-no": {
+          "pause": false,
+          "skipped": true,
+          "risk": 0.3,
+          "threshold": 0.5,
+          "decision": "ALLOW"
+        },
+        "action-merge-pr": {
+          "ok": false,
+          "action": "github.merge_pr",
+          "error": "No PR context available"
+        }
+      },
+      "createdAt": "2026-03-13T02:58:09.096Z",
+      "completedAt": "2026-03-13T02:58:09.135Z",
+      "result": "github.merge_pr"
+    }
+  ],
+  "cronSchedules": [],
+  "hitlApprovals": [],
+  "guardResults": [
+    {
+      "decision": "ALLOW",
+      "reason": "code_merge consensus: 3/3 YES votes",
+      "risk_score": 0.3,
+      "audit_id": "audit_0c0d66f0-1331-4baf-9a8e-e7b64a8ee16b",
+      "votes": [
+        {
+          "evaluator": "security-reviewer",
+          "vote": "YES",
+          "reason": "security-reviewer: Deterministic fallback — no AI model configured",
+          "risk": 0.3
+        },
+        {
+          "evaluator": "performance-analyst",
+          "vote": "YES",
+          "reason": "performance-analyst: Deterministic fallback — no AI model configured",
+          "risk": 0.3
+        },
+        {
+          "evaluator": "code-quality-reviewer",
+          "vote": "YES",
+          "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured",
+          "risk": 0.3
+        }
+      ],
+      "guard_type": "code_merge",
+      "weighted_yes": 1
+    },
+    {
+      "decision": "ALLOW",
+      "reason": "code_merge consensus: 3/3 YES votes",
+      "risk_score": 0.3,
+      "audit_id": "audit_d5e4d298-1d55-42e2-826e-2d2727244536",
+      "votes": [
+        {
+          "evaluator": "security-reviewer",
+          "vote": "YES",
+          "reason": "security-reviewer: Deterministic fallback — no AI model configured",
+          "risk": 0.3
+        },
+        {
+          "evaluator": "performance-analyst",
+          "vote": "YES",
+          "reason": "performance-analyst: Deterministic fallback — no AI model configured",
+          "risk": 0.3
+        },
+        {
+          "evaluator": "code-quality-reviewer",
+          "vote": "YES",
+          "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured",
+          "risk": 0.3
+        }
+      ],
+      "guard_type": "code_merge",
+      "weighted_yes": 1
+    },
+    {
+      "decision": "ALLOW",
+      "reason": "code_merge consensus: 3/3 YES votes",
+      "risk_score": 0.3,
+      "audit_id": "audit_ba44612d-8209-4410-aac6-53c18b709f94",
+      "votes": [
+        {
+          "evaluator": "security-reviewer",
+          "vote": "YES",
+          "reason": "security-reviewer: Deterministic fallback — no AI model configured",
+          "risk": 0.3
+        },
+        {
+          "evaluator": "performance-analyst",
+          "vote": "YES",
+          "reason": "performance-analyst: Deterministic fallback — no AI model configured",
+          "risk": 0.3
+        },
+        {
+          "evaluator": "code-quality-reviewer",
+          "vote": "YES",
+          "reason": "code-quality-reviewer: Deterministic fallback — no AI model configured",
+          "risk": 0.3
+        }
+      ],
+      "guard_type": "code_merge",
+      "weighted_yes": 1
+    }
+  ],
+  "policyAssignments": [],
+  "consensusVotes": [
+    {
+      "id": "cvote_3ecf9d3d-e1b4-4056-b1ef-81a9f62d2cca",
+      "boardId": "workflow-system",
+      "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+      "participantId": "part_9f751faf-9286-4fc8-8e6c-599ee98a4afb",
+      "decision": "YES",
+      "confidence": 0.7,
+      "rationale": "security-reviewer: Deterministic fallback — no AI model configured",
+      "idempotencyKey": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd:security-reviewer",
+      "createdAt": "2026-03-12T22:39:44.049Z"
+    },
+    {
+      "id": "cvote_6232b0e0-ac3a-4343-9e99-f7ade5bd86fc",
+      "boardId": "workflow-system",
+      "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+      "participantId": "part_18108055-de61-44f6-8fca-6d7bf654a873",
+      "decision": "YES",
+      "confidence": 0.7,
+      "rationale": "performance-analyst: Deterministic fallback — no AI model configured",
+      "idempotencyKey": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd:performance-analyst",
+      "createdAt": "2026-03-12T22:39:44.049Z"
+    },
+    {
+      "id": "cvote_2d0d0d41-ceeb-4ad4-8fea-c38d79a6a069",
+      "boardId": "workflow-system",
+      "runId": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd",
+      "participantId": "part_1595ab32-99e9-4d68-aed4-d39d91cbe7b5",
+      "decision": "YES",
+      "confidence": 0.7,
+      "rationale": "code-quality-reviewer: Deterministic fallback — no AI model configured",
+      "idempotencyKey": "wfrun_f62dcf3c-5211-43b9-bc5c-2d541396fccd:code-quality-reviewer",
+      "createdAt": "2026-03-12T22:39:44.050Z"
+    },
+    {
+      "id": "cvote_b2ef1331-2f00-48a7-ab13-b37de35f46d3",
+      "boardId": "workflow-system",
+      "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+      "participantId": "part_9f751faf-9286-4fc8-8e6c-599ee98a4afb",
+      "decision": "YES",
+      "confidence": 0.7,
+      "rationale": "security-reviewer: Deterministic fallback — no AI model configured",
+      "idempotencyKey": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f:security-reviewer",
+      "createdAt": "2026-03-12T23:14:27.138Z"
+    },
+    {
+      "id": "cvote_bee11322-08d0-4be9-99c7-bef932bca9fa",
+      "boardId": "workflow-system",
+      "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+      "participantId": "part_18108055-de61-44f6-8fca-6d7bf654a873",
+      "decision": "YES",
+      "confidence": 0.7,
+      "rationale": "performance-analyst: Deterministic fallback — no AI model configured",
+      "idempotencyKey": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f:performance-analyst",
+      "createdAt": "2026-03-12T23:14:27.141Z"
+    },
+    {
+      "id": "cvote_075bcdd5-b845-4fc3-ae54-b67c0facf597",
+      "boardId": "workflow-system",
+      "runId": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f",
+      "participantId": "part_1595ab32-99e9-4d68-aed4-d39d91cbe7b5",
+      "decision": "YES",
+      "confidence": 0.7,
+      "rationale": "code-quality-reviewer: Deterministic fallback — no AI model configured",
+      "idempotencyKey": "wfrun_e1a30183-199b-4334-b1fa-ef5152cea83f:code-quality-reviewer",
+      "createdAt": "2026-03-12T23:14:27.142Z"
+    },
+    {
+      "id": "cvote_69a19858-5fc5-4f4d-844a-39855eebcb52",
+      "boardId": "workflow-system",
+      "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+      "participantId": "part_9f751faf-9286-4fc8-8e6c-599ee98a4afb",
+      "decision": "YES",
+      "confidence": 0.7,
+      "rationale": "security-reviewer: Deterministic fallback — no AI model configured",
+      "idempotencyKey": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20:security-reviewer",
+      "createdAt": "2026-03-13T02:58:09.112Z"
+    },
+    {
+      "id": "cvote_a99707d8-ae3e-4018-8dae-d94871cc1f91",
+      "boardId": "workflow-system",
+      "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+      "participantId": "part_18108055-de61-44f6-8fca-6d7bf654a873",
+      "decision": "YES",
+      "confidence": 0.7,
+      "rationale": "performance-analyst: Deterministic fallback — no AI model configured",
+      "idempotencyKey": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20:performance-analyst",
+      "createdAt": "2026-03-13T02:58:09.114Z"
+    },
+    {
+      "id": "cvote_65b8020f-b086-4ce0-9b12-a3f45cc7a731",
+      "boardId": "workflow-system",
+      "runId": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20",
+      "participantId": "part_1595ab32-99e9-4d68-aed4-d39d91cbe7b5",
+      "decision": "YES",
+      "confidence": 0.7,
+      "rationale": "code-quality-reviewer: Deterministic fallback — no AI model configured",
+      "idempotencyKey": "wfrun_42ebd809-eff8-49c2-8293-7eac45529c20:code-quality-reviewer",
+      "createdAt": "2026-03-13T02:58:09.116Z"
+    }
+  ]
+}
